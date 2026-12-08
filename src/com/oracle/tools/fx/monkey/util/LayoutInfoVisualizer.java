@@ -273,7 +273,7 @@ public class LayoutInfoVisualizer {
                 lines = new Group();
                 lines.setAutoSizeChildren(false);
                 lines.setViewOrder(TEXT_LINES_VIEW_ORDER);
-                lines.nodeOrientationProperty().bind(owner.get().nodeOrientationProperty());
+                lines.setNodeOrientation(NodeOrientation.LEFT_TO_RIGHT);
                 lines.setManaged(false);
                 parent.getChildren().add(lines);
             }
