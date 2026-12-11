@@ -34,6 +34,7 @@ import javafx.beans.property.SimpleBooleanProperty;
 import javafx.beans.property.SimpleObjectProperty;
 import javafx.event.EventHandler;
 import javafx.geometry.Bounds;
+import javafx.geometry.NodeOrientation;
 import javafx.geometry.Point2D;
 import javafx.geometry.Rectangle2D;
 import javafx.scene.Group;
@@ -272,6 +273,7 @@ public class LayoutInfoVisualizer {
                 lines = new Group();
                 lines.setAutoSizeChildren(false);
                 lines.setViewOrder(TEXT_LINES_VIEW_ORDER);
+                lines.setNodeOrientation(NodeOrientation.LEFT_TO_RIGHT);
                 lines.setManaged(false);
                 parent.getChildren().add(lines);
             }
